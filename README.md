@@ -1,4 +1,4 @@
-the development of atlas practice is currently paused and will surely get major updates, and i would try to make AP the best practice plugin :)
+the development of atlas practice is currently paused and will surely get major updates within a few months, and i would try to make AP the best practice plugin :)
 
 # AtlasPractice
 
